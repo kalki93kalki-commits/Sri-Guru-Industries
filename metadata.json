@@ -1,0 +1,6 @@
+{
+  "name": "Sri Guru Industries",
+  "description": "Precision engineering and machining landing page for Sri Guru Industries, manufacturers of precision turned components, bespoke fasteners, and auto lathe parts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
